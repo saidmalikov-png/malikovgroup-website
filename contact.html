@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • Malikov Group</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+  <meta name="description" content="Malikov Group — Fractional Finance, Accounting, and Advisory Services." />
+</head>
+<body>
+  
+<div class="nav">
+  <div class="inner container">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div class="name">Malikov Group LLC</div>
+    </div>
+    <div class="menu">
+      <a href="/index.html">Home</a>
+      <a href="/services.html">Services</a>
+      <a href="/team.html">Team</a>
+      <a href="/philosophy.html">Philosophy</a>
+      <a href="/articles.html">Articles</a>
+      <a class="cta" href="/contact.html">Contact</a>
+    </div>
+  </div>
+</div>
+
+  <header class="hero" style="background-image: url('/images/pexels-leeloothefirst-8962475.jpg'); background-size: cover; background-position: center;">
+    <div class="container">
+      <span class="badge">Fractional Finance, Accounting & Advisory</span>
+      <h1>Contact & Scheduling</h1>
+      <p class="sub">Talk is cheap — outcomes aren’t. Book a quick conversation or drop us a note.</p>
+      <div class="actions">
+        <a class="btn primary" href="/contact.html">Book a Conversation</a>
+        <a class="btn" href="/services.html">Explore Services</a>
+      </div>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container">
+      
+<div class="grid cards">
+  <div class="card">
+    <h3>Book a Conversation</h3>
+    <p>Have a challenge we can solve? Use our scheduler below.</p>
+    <div class="card" style="padding:0">
+      <!-- Replace the src with your Reclaim (or Calendly) scheduling link iframe iframes are supported. -->
+      <iframe src="https://example.com/your-scheduling-link" title="Schedule with Malikov Group" style="width:100%;height:600px;border:0;"></iframe>
+    </div>
+    <p class="small">If your scheduler doesn’t support iframes, replace the iframe with a button linking to your booking page.</p>
+  </div>
+
+  <div class="card">
+    <h3>Contact Form</h3>
+    <form name="contact" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="contact">
+      <div class="row">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required>
+        </div>
+      </div>
+      <div class="row-1">
+        <div>
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" type="submit">Send</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>Newsletter</h3>
+    <p>Get practical, no‑fluff finance ops insights. Occasional — only when it’s actually useful.</p>
+    <form name="newsletter" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="newsletter">
+      <div class="row">
+        <div>
+          <label for="nname">Name</label>
+          <input id="nname" name="name">
+        </div>
+        <div>
+          <label for="nemail">Email</label>
+          <input id="nemail" type="email" name="email" required>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" type="submit">Subscribe</button>
+      </div>
+    </form>
+    <p class="small">On Netlify, form submissions appear under <code class="kbd">Forms</code>. You can later plug this into Buttondown/Substack via webhook/Zapier.</p>
+  </div>
+</div>
+
+    </div>
+  </main>
+  
+<div class="footer">
+  <div class="container">
+    © 2025 Malikov Group. Outcome-driven advisory. • <a href="/contact.html">Get in touch</a>
+  </div>
+</div>
+
+</body>
+</html>
